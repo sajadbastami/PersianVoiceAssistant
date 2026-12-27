@@ -227,7 +227,7 @@ class VoiceControlService : AccessibilityService(), RecognitionListener {
             .replace('ي', 'ی')
             .replace('ك', 'ک')
             .replace('‌', ' ')
-            .replace(Regex("\s+"), " ")
+            .replace(Regex("\\s+"), " ")
             .trim()
     }
 
